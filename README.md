@@ -17,7 +17,7 @@
 ### 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,react,nextjs,nodejs,expressjs,laravel,mysql,mongodb,postgresql,typescript,javascript,python,php,git,github,postman,firebase,androidstudio,idea,docker" />
+  <img src="https://skillicons.dev/icons?i=flutter,react,nextjs,nodejs,expressjs,laravel,mysql,mongodb,postgresql,go,typescript,javascript,python,php,git,github,postman,firebase,androidstudio,idea,docker,ubuntu" />
 </p>
 
 <hr>
@@ -25,7 +25,7 @@
 ### 🧑🏻‍💻 Currently Learning
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,redis,ubuntu&perline=10" />
+  <img src="https://skillicons.dev/icons?i=redis,jenkins&perline=10" />
 </p>
 
 <hr>
