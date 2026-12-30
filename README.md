@@ -28,7 +28,7 @@
   <img src="https://skillicons.dev/icons?i=redis,jenkins&perline=10" />
 </p>
 
-<hr>
+<!-- <hr>
 
 <p align="center">
   <picture>
@@ -38,7 +38,7 @@
   </picture>
 </p>
 
-<hr>
+<hr> -->
 
 ### 📶 My Stats
 
